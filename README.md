@@ -7,9 +7,7 @@
 Откройте раздел **[Releases](../../releases/latest)** и выберите нужный выпуск:
 
 - `FlashReleaseNext-<версия>-setup.exe` — установщик;
-- `FlashReleaseNext-<версия>-portable.zip` — портативная папка;
 - `FlashReleaseNext-<версия>-portable.exe` — однофайловый портатив;
-- `FlashReleaseNext-<версия>-docs.zip` — документация.
 
 ## Обновления из программы
 
