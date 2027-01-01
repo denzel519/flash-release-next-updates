@@ -1,7 +1,3 @@
-<div align="center">
-  <img src="https://raw.githubusercontent.com/denzel519/flash-release-next-updates/main/brand-banner.png" alt="Flash Release Next — один мастер. Несколько форматов." width="860">
-</div>
-
 # Flash Release Next 1.8.2
 
 **Готовые релизы фильмов и сериалов, компьютерных игр, книг и музыки — в одном настольном мастере для Windows.**
